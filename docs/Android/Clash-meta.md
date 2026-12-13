@@ -23,7 +23,7 @@ keywords: [安卓科学上网, Clash Meta, CMFA, 翻儿Cloud, 安卓翻墙, 代�
 === "⚡ 国内极速下载 (推荐)"
 
     适合无法访问外网的新用户。
-    👉 **[点击下载 Clash Meta 客户端 (国内镜像)](http://wwbie.appbco.com/b018819vqb)**
+    👉 **[点击下载 Clash Meta 客户端 (国内镜像)](http://wwbie.iyiy7.com/b0187zb79a)**
     *(备用全平台下载站（推荐）：[点击访问](https://file.pmxu.xyz/%E8%BD%AF%E4%BB%B6/ClashMetaForAndroid))*
 
 === "🐙 官方 GitHub 下载"
@@ -107,7 +107,7 @@ keywords: [安卓科学上网, Clash Meta, CMFA, 翻儿Cloud, 安卓翻墙, 代�
     2. 找到您导入的 `翻儿Cloud` 配置文件，点击其最右侧的 **「三个点 (⋮)」** 更多按钮。
     3. 在弹出的菜单中选择 **「更新 (Update)」**。
     4. 稍等片刻，屏幕底部提示更新成功后，回到「代理」页面即可看到最新的节点列表。
-
+    
     ??? tip "▶️ 点击展开：更新订阅演示 (GIF)"
         <div align="center">
           <img src="https://cdn.jsdelivr.net/gh/ifanrBook/docs@main/blog-img/cmfa-2.gif" alt="Clash Meta 更新订阅演示" width="60%" referrerpolicy="no-referrer" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
@@ -120,7 +120,7 @@ keywords: [安卓科学上网, Clash Meta, CMFA, 翻儿Cloud, 安卓翻墙, 代�
 === "🛠️ 更新失败排障（走代理更新）"
 
     如果提示“更新配置失败”或“网络超时”，通常是**订阅地址解析被当地运营商临时阻断了**。请执行“先上车，再买票”的操作：
-
+    
     1. 退回 Clash.Meta 主界面，**先点击启动按钮（开启系统 VPN 代理）**。
     2. 进入「代理」页面，随便选择一个**当前还能连得上**的旧节点。
     3. 确保手机已处于外网连通状态后，再次进入「配置」栏。

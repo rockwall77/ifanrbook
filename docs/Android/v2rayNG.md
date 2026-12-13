@@ -23,7 +23,7 @@ keywords: [安卓科学上网, v2rayNG, 安卓翻墙, 翻儿Cloud, v2rayNG配置
 === "⚡ 国内极速下载 (推荐)"
 
     适合无法访问外网的新用户。
-    👉 **[点击下载 v2rayNG 客户端 (国内镜像)](http://wwbie.appboz.com/b0187zb89g)**
+    👉 **[点击下载 v2rayNG 客户端 (国内镜像)](http://wwbie.iyiy7.com/b0187zb79a)**
     *(备用全平台下载站（推荐）：[点击访问](https://file.pmxu.xyz/%E8%BD%AF%E4%BB%B6/v2rayNG))*
 
 === "🐙 官方 GitHub 下载"
@@ -91,7 +91,7 @@ keywords: [安卓科学上网, v2rayNG, 安卓翻墙, 翻儿Cloud, v2rayNG配置
     2. 点击右上角的 **「三个点 (⋮)」** 更多按钮。
     3. 在弹出的菜单选项中点击 **「更新订阅」**。
     4. 稍等片刻，屏幕下方会提示更新成功，并刷出翻儿Cloud 最新的国家地区节点列表。
-
+    
     ??? tip "▶️ 点击展开：更新订阅演示 (GIF)"
         <div align="center">
           <img src="https://cdn.jsdelivr.net/gh/Dacui777/mypicgo@main/guide/v2-update-sub.gif" alt="v2rayNG 更新订阅演示" width="50%" referrerpolicy="no-referrer" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
@@ -104,7 +104,7 @@ keywords: [安卓科学上网, v2rayNG, 安卓翻墙, 翻儿Cloud, v2rayNG配置
 === "🛠️ 更新失败排障"
 
     由于国内网络环境复杂，有时会出现点击更新后毫无反应，或提示“网络超时”、“无法连接”的情况，请按以下顺序尝试：
-
+    
     1. **切换网络环境：** 暂时断开家里的 WiFi，使用手机的 **4G/5G 数据流量** 再次尝试点击更新。
     2. **走代理强制更新：**
        * 先随便选择一个**当前还能连得上**的旧节点；

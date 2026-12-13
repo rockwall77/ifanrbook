@@ -27,7 +27,7 @@ Clash Verge 针对苹果不同的处理器芯片提供了不同的安装包，�
 === "⚡ 国内极速下载 (推荐)"
 
     适合无法访问外网的新用户。
-    👉 **[点击下载 macOS 版 Clash Verge (国内镜像)](http://wwbie.appboz.com/b018819u6f)**
+    👉 **[点击下载 macOS 版 Clash Verge (国内镜像)](http://wwbie.iyiy7.com/b0187zb78j)**
     *(备用全平台下载站（推荐）：[点击访问](https://file.pmxu.xyz/%E8%BD%AF%E4%BB%B6/clash-verge-rev))*
 
 === "🐙 官方 GitHub 下载"
@@ -128,22 +128,22 @@ Clash Verge 针对苹果不同的处理器芯片提供了不同的安装包，�
     2. 找到您导入的 `翻儿Cloud` 配置文件卡片。
     3. 点击卡片右上角的 **「半圆形刷新箭头」** 图标（或右键选择「更新」/「更新（通过代理）」）。
     4. 等待上方进度条跑完，节点列表即会自动同步至最新状态。
-
+    
     <div align="center">
       <img src="https://ifanr.org/file/e6e8865181edb849cceae.png" alt="macOS Clash Verge 更新订阅" width="80%">
     </div>
-
+    
     > 💡 **自动化维护与排障：** 强烈建议在编辑订阅时将 **“更新间隔”** 设为 `1440` 分钟（每天自动刷新）；若遇更新失败，请检查 Mac 本地时间是否与 [time.is](https://time.is) 同步，并先开启「系统代理」或 TUN 模式（或切换“全局”模式）后通过代理更新。
 
 === "⬆️ 在线升级客户端版本"
 
     保持客户端处于最新版本，能够获得更好的协议支持与更低的内核占用。Clash Verge 支持应用内平滑升级：
-
+    
     1. 注意观察桌面右上角或程序坞中客户端图标，若出现红色的 **“NEW”** 字样，表示有新版本可供升级。
     2. 点击带有“NEW”提示的图标，系统会弹出升级提示页面。
     3. 直接在此页面点击 **「更新 (Update)」**。
     4. 下载完成后，软件会自动重启并应用最新版本。
-
+    
     <div align="center">
       <img src="https://ifanr.org/file/ff8cffd5be74532206f9a.png" alt="macOS Clash Verge 在线升级" width="80%">
     </div>

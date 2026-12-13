@@ -1,7 +1,7 @@
 ---
-title: 全平台客户端配置教程与最新入口 (2026版)
+title: 翻儿Cloud官网帮助中心
 description: 2026年最新翻儿Cloud官方使用文档与全平台网络代理配置指南，涵盖苹果 iOS（Shadowrocket、Stash、Loon、Quantumult X、Clash Mi）、安卓（Clash Meta、v2rayNG）、Windows、macOS、华硕梅林路由器与 OpenWrt 软路由图文视频教程。
-keywords: [翻儿Cloud, 翻儿Cloud官方文档, 科学上网教程, 全平台代理配置, Shadowrocket, Stash, Loon, Quantumult X, Clash Mi, Clash Verge, v2rayNG, v2rayN, MerlinClash, OpenClash, PassWall, 永久发布页]
+keywords: [翻儿Cloud, 翻儿Cloud官方文档, 科学上网教程, 全平台代理配置, Shadowrocket, Stash, Loon, Quantumult X, Clash Mi, Clash Verge, v2rayNG, v2rayN, MerlinClash, OpenClash, PassWall, 翻儿cloud永久发布页]
 ---
 
 # 📖 翻儿Cloud 官方使用文档
