@@ -1,5 +1,5 @@
 ---
-title: 翻儿Cloud 官方使用文档 - 全平台客户端配置教程与最新入口 (2026版)
+title: 全平台客户端配置教程与最新入口 (2026版)
 description: 2026年最新翻儿Cloud官方使用文档与全平台网络代理配置指南，涵盖苹果 iOS（Shadowrocket、Stash、Loon、Quantumult X、Clash Mi）、安卓（Clash Meta、v2rayNG）、Windows、macOS、华硕梅林路由器与 OpenWrt 软路由图文视频教程。
 keywords: [翻儿Cloud, 翻儿Cloud官方文档, 科学上网教程, 全平台代理配置, Shadowrocket, Stash, Loon, Quantumult X, Clash Mi, Clash Verge, v2rayNG, v2rayN, MerlinClash, OpenClash, PassWall, 永久发布页]
 ---
@@ -64,12 +64,12 @@ keywords: [翻儿Cloud, 翻儿Cloud官方文档, 科学上网教程, 全平台�
 | **📲 苹果手机 / iPad** | **Loon** | 界面优雅、插件生态丰富，支持灵活分流（美区付费） | [查看详细教程 →](iPhone/Loon.md) |
 | **📲 苹果手机 / iPad** | **Quantumult X（圈X）** | 极客热门工具，支持高级重写与脚本规则（美区付费） | [查看详细教程 →](iPhone/QuantumultX.md) |
 | **📲 苹果手机 / iPad** | **Clash Mi** | 基于 Mihomo 原生内核，**免费好用**、开箱即用 | [查看详细教程 →](iPhone/ClashMi.md) |
-| **📱 安卓手机 / 平板** | **Clash Meta (CMFA)** | 支持智能规则分流与一键导入，安卓端主力推荐 | [使用教程](Android/Clash-meta.md) · [更新订阅](Android/Clashgengxindy.md) |
-| **📱 安卓手机 / 平板** | **v2rayNG** | 开源免费、轻量省电，兼容性强、上手简单 | [使用教程](Android/v2rayNG.md) · [更新订阅](Android/v2rayng-update.md) |
-| **🖥️ MacBook 苹果电脑** | **Clash Verge-Rev** | 颜值高、支持 TUN 全局接管，macOS 首选客户端 | [使用教程](MacBook/clashverge.md) · [更新订阅](MacBook/clashverge-uodate.md) |
-| **🖥️ MacBook 苹果电脑** | **v2rayN (macOS)** | 开源多内核客户端，轻量稳定、适合进阶用户 | [使用教程](MacBook/v2rayn-macos.md) · [更新订阅](MacBook/v2rayn-macos-update.md) |
-| **💻 Windows 电脑** | **Clash Verge-Rev** | 新一代桌面客户端，一键导入 + TUN 模式全接管 | [使用教程](Windows/ClashVerge.md) · [更新订阅](Windows/gengxindingyue.md) |
-| **💻 Windows 电脑** | **v2rayN** | Windows 经典老牌开源客户端，轻量稳定兼容性佳 | [使用教程](Windows/v2rayN.md) · [更新订阅](Windows/v2rayn-update.md) |
+| **📱 安卓手机 / 平板** | **Clash Meta (CMFA)** | 支持智能规则分流与一键导入，安卓端主力推荐 | [查看详细教程 →](Android/Clash-meta.md) |
+| **📱 安卓手机 / 平板** | **v2rayNG** | 开源免费、轻量省电，兼容性强、上手简单 | [查看详细教程 →](Android/v2rayNG.md) |
+| **🖥️ MacBook 苹果电脑** | **Clash Verge-Rev** | 颜值高、支持 TUN 全局接管，macOS 首选客户端 | [查看详细教程 →](MacBook/clashverge.md) |
+| **🖥️ MacBook 苹果电脑** | **v2rayN (macOS)** | 开源多内核客户端，轻量稳定、适合进阶用户 | [查看详细教程 →](MacBook/v2rayn-macos.md) |
+| **💻 Windows 电脑** | **Clash Verge-Rev** | 新一代桌面客户端，一键导入 + TUN 模式全接管 | [查看详细教程 →](Windows/ClashVerge.md) |
+| **💻 Windows 电脑** | **v2rayN** | Windows 经典老牌开源客户端，轻量稳定兼容性佳 | [查看详细教程 →](Windows/v2rayN.md) |
 | **📶 华硕 / 梅林路由器** | **MerlinClash（小猫咪）** | 智能分流与 Fake-IP 加速，电视盒子/主机体验极佳 | [查看详细教程 →](Router/Merlinclash.md) |
 | **📶 华硕 / 梅林路由器** | **科学上网（Helloworld）** | 梅林软件中心经典插件，大陆白名单分流稳定省心 | [查看详细教程 →](Router/helloworld.md) |
 | **🛜 OpenWrt 软路由** | **OpenClash** | 基于 Meta 内核，支持 Fake-IP 与可视化控制面板 | [查看详细教程 →](Wrouter/openclash.md) |

@@ -90,20 +90,14 @@ nav:
       - Quantumult X 使用教程: iPhone/QuantumultX.md
       - Clash Mi 使用教程: iPhone/ClashMi.md
   - 📱 安卓手机:
-      - Clash MetaForAndroid使用教程: Android/Clash-meta.md
-      - Clash.Meta更新订阅教程: Android/Clashgengxindy.md
-      - v2rayNG For Android使用教程: Android/v2rayNG.md
-      - v2rayNG 更新订阅教程: Android/v2rayng-update.md
+      - Clash Meta 使用教程: Android/Clash-meta.md
+      - v2rayNG 使用教程: Android/v2rayNG.md
   - 🖥️ MacBook苹果电脑:
-      - V2rayN MacOS教程: MacBook/v2rayn-macos.md
-      - V2rayN MacOS更新订阅教程: MacBook/v2rayn-macos-update.md
-      - clashverge使用教程: MacBook/clashverge.md
-      - clashverge更新订阅教程: MacBook/clashverge-uodate.md
+      - Clash Verge 使用教程: MacBook/clashverge.md
+      - v2rayN MacOS 教程: MacBook/v2rayn-macos.md
   - 💻 Windows微软电脑:
-      - Clash Verge使用教程: Windows/ClashVerge.md
-      - Clash Verge更新订阅教程: Windows/gengxindingyue.md
+      - Clash Verge 使用教程: Windows/ClashVerge.md
       - v2rayN 使用教程: Windows/v2rayN.md
-      - v2rayN 更新订阅教程: Windows/v2rayn-update.md
   - 📶 路由器-梅林插件配置:
       - Helloworld 科学上网教程: Router/helloworld.md
       - MerlinClash 小猫咪教程: Router/Merlinclash.md

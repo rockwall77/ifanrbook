@@ -1,7 +1,7 @@
 ---
-title: v2rayN for Windows 详细使用教程与配置指南
-description: 2026年最新翻儿Cloud v2rayN for Windows 客户端下载、安装、订阅配置、路由分流及 TUN 模式开启的保姆级图文视频教程。
-keywords: [v2rayN教程, Windows科学上网, v2rayN配置, 翻儿Cloud, TUN模式, 代理设置]
+title: v2rayN for Windows 详细使用与更新订阅教程 (2026版)
+description: 2026年最新翻儿Cloud v2rayN for Windows 客户端下载、安装、订阅配置、路由分流、TUN 模式开启、订阅更新及内核维护保姆级图文视频教程。
+keywords: [v2rayN教程, Windows科学上网, v2rayN配置, 翻儿Cloud, TUN模式, 代理设置, v2rayN更新, Xray-Core, Geo文件更新]
 ---
 
 # 💻 v2rayN For Windows 使用指南 (2026 版)
@@ -50,10 +50,10 @@ keywords: [v2rayN教程, Windows科学上网, v2rayN配置, 翻儿Cloud, TUN模�
 
 ### 第一步：获取 v2ray 订阅链接
 
-1. 登录 [翻儿Cloud 官方控制台](https://zifanr.net/auth/register?code=freedom)。
+1. 登录 [翻儿Cloud 官方控制台](https://zifanr.net/auth/register?code=freedom)。（*若官网打不开，请访问永久发布页 **[https://get.imfaner.com/](https://get.imfaner.com/)** 获取最新入口。*）
 2. 在控制台「首页」的右下角，找到并点击 **「复制 v2ray 订阅链接」** 按钮。
 
-### 第二步：配置并更新订阅
+### 第二步：配置并拉取订阅
 
 1. 双击打开 v2rayN 主界面。
 2. 依次点击顶部菜单的 **「订阅分组」** -> **「订阅分组设置」** -> **「添加」**。
@@ -134,21 +134,55 @@ TUN 模式通过在操作系统内核层创建一个“虚拟网卡”，实现�
 
 ---
 
-## 📺 6. 完整视频教程
+## 🔄 6. 订阅更新与内核维护
 
-如果您在配置过程中遇到任何困难，可以观看下方为您准备的完整版视频教程：
+翻儿Cloud 会定期维护与扩容节点。若发现节点无法连接或出现超时，建议及时更新订阅并定期升级底层内核：
+
+=== "📡 手动与自动更新订阅"
+
+    1. 打开 v2rayN 主界面。
+    2. 点击顶部菜单 **「订阅分组」** -> **「更新全部订阅 (不通过代理)」**。
+    3. 若提示失败或超时，请先连接任意可用旧节点（或开启 TUN / 绕过大陆模式），再选择 **「更新全部订阅 (通过代理)」**。
+    4. 等待界面刷新出最新节点列表后，即可测速并重连。
+
+    ??? tip "▶️ 点击展开：v2rayN 更新订阅演示视频"
+        <video width="100%" controls referrerpolicy="no-referrer" preload="metadata">
+          <source src="https://itsmyimg.sev7.xyz/i26pic/v2-update.mp4" type="video/mp4">
+        </video>
+        *(💡 若视频依然缓冲较慢，可 <a href="https://itsmyimg.sev7.xyz/i26pic/v2-update.mp4" target="_blank">点击此处直接播放</a>)*
+
+    > 💡 **自动化维护小贴士：** 建议进入 v2rayN 的 **「设置」**，勾选 **“启动时自动更新订阅”**，每次开机启动即可自动同步最新线路。
+
+=== "🛠️ 软件、内核与 Geo 规则维护"
+
+    定期更新软件内核与路由文件，是保障兼容新协议与连接稳定性的关键：
+
+    1. 在 v2rayN 主界面顶部点击 **「检查更新」**。
+    2. 分别点击以下选项完成升级：
+       - **检查更新 v2rayN**（主程序）
+       - **检查更新 Xray-Core / sing-box Core**（底层核心引擎）
+       - **检查更新 Geo files**（核心路由规则文件）
+    3. 下载完成后，程序会自动完成替换与重启。
+
+---
+
+## 📺 7. 完整视频教程
+
+如果您在配置或维护过程中遇到任何困难，可以观看下方为您准备的完整版视频教程：
 
 !!! note "YouTube 完整版配置指南"
     <div align="center">
       <a href="https://www.youtube.com/watch?v=DRswmED2JZ4" target="_blank">
-        <img src="https://img.youtube.com/vi/DRswmED2JZ4/0.jpg" alt="v2rayN 详细配置视频教程" width="70%" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+        <img src="https://img.youtube.com/vi/DRswmED2JZ4/0.jpg" alt="v2rayN 详细配置与维护视频教程" width="70%" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
       </a>
       <br>
       <br>
-      👉 <strong><a href="https://www.youtube.com/watch?v=DRswmED2JZ4" target="_blank">点击观看：v2rayN 详细配置视频教程</a></strong>
+      👉 <strong><a href="https://www.youtube.com/watch?v=DRswmED2JZ4" target="_blank">点击观看：v2rayN 详细配置与更新维护视频教程</a></strong>
     </div>
 
 ---
+
+## 🛡️ 8. 账号安全须知
 
 !!! danger "账号隐私与安全警告"
     您的**订阅链接**等同于您的账号密码凭证！请务必妥善保管，**切勿在任何公开平台（如贴吧、群聊、论坛）截图或泄露**。若因泄露导致流量被盗刷超标或账号被封禁，需自行承担责任。

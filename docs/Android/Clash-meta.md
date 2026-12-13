@@ -1,7 +1,7 @@
 ---
-title: Clash Meta for Android 详细使用教程与配置指南
-description: 2026年最新翻儿Cloud安卓手机端 Clash Meta for Android (CMFA) 客户端下载、纯净模式安装、一键订阅配置及自动分流代理教程。
-keywords: [安卓科学上网, Clash Meta, CMFA, 翻儿Cloud, 安卓翻墙, 代理设置, 华为纯净模式]
+title: Clash Meta for Android 详细使用与更新订阅教程 (2026版)
+description: 2026年最新翻儿Cloud安卓手机端 Clash Meta for Android (CMFA) 客户端下载、纯净模式安装、一键订阅配置、自动分流、订阅更新与故障排查保姆级教程。
+keywords: [安卓科学上网, Clash Meta, CMFA, 翻儿Cloud, 安卓翻墙, 代理设置, 华为纯净模式, 安卓Clash更新, CMFA排障]
 ---
 
 # 🤖 Clash Meta for Android 使用指南 (2026 版)
@@ -86,7 +86,6 @@ keywords: [安卓科学上网, Clash Meta, CMFA, 翻儿Cloud, 安卓翻墙, 代�
   <img src="https://cdn.jsdelivr.net/gh/ifanrBook/docs@main/blog-img/cmfa.gif" alt="激活与启动演示" width="60%" referrerpolicy="no-referrer" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
 </div>
 
-
 ### 第三步：选择节点与路由模式
 1. 启动成功后，点击主界面的 **「代理 (Proxy)」** 按钮进入节点列表。
 2. 点击右上角的“三个点”，将 **「模式」** 建议设置为 **「规则模式 (Rule)」**（此模式可实现国内直连、海外走代理的智能自动分流）。
@@ -96,12 +95,43 @@ keywords: [安卓科学上网, Clash Meta, CMFA, 翻儿Cloud, 安卓翻墙, 代�
   <img src="https://cdn.jsdelivr.net/gh/ifanrBook/docs@main/blog-img/cmfa-1.gif" alt="选择节点演示" width="60%" referrerpolicy="no-referrer" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
 </div>
 
+---
+
+## 🔄 4. 订阅更新与故障排查
+
+翻儿Cloud 会定期维护与扩容服务器节点。若发现节点大面积超时或无法连接，请及时更新您的专属订阅以获取最新线路：
+
+=== "📡 常规手动更新订阅"
+
+    1. 打开 Clash.Meta 客户端，点击进入 **「配置 (Profiles)」** 栏。
+    2. 找到您导入的 `翻儿Cloud` 配置文件，点击其最右侧的 **「三个点 (⋮)」** 更多按钮。
+    3. 在弹出的菜单中选择 **「更新 (Update)」**。
+    4. 稍等片刻，屏幕底部提示更新成功后，回到「代理」页面即可看到最新的节点列表。
+
+    ??? tip "▶️ 点击展开：更新订阅演示 (GIF)"
+        <div align="center">
+          <img src="https://cdn.jsdelivr.net/gh/ifanrBook/docs@main/blog-img/cmfa-2.gif" alt="Clash Meta 更新订阅演示" width="60%" referrerpolicy="no-referrer" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+        </div>
+
+=== "⚙️ 开启自动更新（推荐）"
+
+    强烈建议在导入或编辑 `翻儿Cloud` 订阅时，将 **「自动更新时间」** 设置为 **`1440` 分钟**（即每天自动更新一次）。这样客户端会在后台默默拉取官方最新线路，省去手动更新的烦恼！
+
+=== "🛠️ 更新失败排障（走代理更新）"
+
+    如果提示“更新配置失败”或“网络超时”，通常是**订阅地址解析被当地运营商临时阻断了**。请执行“先上车，再买票”的操作：
+
+    1. 退回 Clash.Meta 主界面，**先点击启动按钮（开启系统 VPN 代理）**。
+    2. 进入「代理」页面，随便选择一个**当前还能连得上**的旧节点。
+    3. 确保手机已处于外网连通状态后，再次进入「配置」栏。
+    4. 点击配置文件右侧的三个点，重新执行 **「更新」**。
+    5. 此时更新流量将通过海外节点加密传输，通常可 100% 绕过阻断成功拉取最新订阅！
 
 ---
 
-## 📺 4. 完整视频教程
+## 📺 5. 完整视频教程
 
-如果您在配置过程中遇到任何困难，可以观看下方为您准备的完整版视频教程：
+如果您在配置或维护过程中遇到任何困难，可以观看下方为您准备的完整版视频教程：
 
 !!! note "YouTube 完整版配置指南"
     <div align="center">
@@ -110,12 +140,12 @@ keywords: [安卓科学上网, Clash Meta, CMFA, 翻儿Cloud, 安卓翻墙, 代�
       </a>
       <br>
       <br>
-      👉 <strong><a href="https://www.youtube.com/watch?v=tRlcG5bwXTE" target="_blank">点击观看：安卓 Clash Meta 详细配置视频教程</a></strong>
+      👉 <strong><a href="https://www.youtube.com/watch?v=tRlcG5bwXTE" target="_blank">点击观看：安卓 Clash Meta 详细配置与维护视频教程</a></strong>
     </div>
 
 ---
 
-## 🛡️ 5. 账号安全须知
+## 🛡️ 6. 账号安全须知
 
 !!! danger "关键隐私提示"
     您的**订阅链接**等同于您的账号密码总集成！请务必妥善保管，**切勿在任何公开平台（如贴吧、群聊、抖音等）截图或泄露**，以免造成流量被盗刷或账号失效。

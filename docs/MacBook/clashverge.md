@@ -1,7 +1,7 @@
 ---
-title: Clash Verge-Rev for macOS 详细使用教程与配置指南
-description: 2026年最新翻儿Cloud苹果电脑 MacBook M芯片/Intel芯片 Clash Verge 客户端下载、安装报错修复、订阅配置及 TUN 模式教程。
-keywords: [MacBook科学上网, Clash Verge macOS, 翻儿Cloud, 苹果电脑翻墙, xattr修复, 代理设置]
+title: Clash Verge-Rev for macOS 详细使用与更新订阅教程 (2026版)
+description: 2026年最新翻儿Cloud苹果电脑 MacBook M芯片/Intel芯片 Clash Verge 客户端下载、安装报错修复、订阅配置、TUN 模式、订阅更新及在线升级保姆级教程。
+keywords: [MacBook科学上网, Clash Verge macOS, 翻儿Cloud, 苹果电脑翻墙, xattr修复, 代理设置, macOS Clash更新, Clash Verge 升级]
 ---
 
 # 🍏 Clash Verge-Rev For macOS 使用指南 (2026 版)
@@ -21,7 +21,7 @@ Clash Verge 针对苹果不同的处理器芯片提供了不同的安装包，�
 
 !!! info "芯片版本选择指南"
     * **Apple M 系列芯片 (M1/M2/M3/M4 等)：** 请下载带有 `aarch64` 或 `arm64` 字样的 `.dmg` 文件。
-    * **Intel 芯片：** 请下载带有 `x64`字样的 `.dmg` 文件。
+    * **Intel 芯片：** 请下载带有 `x64` 字样的 `.dmg` 文件。
     * ⚠️ *系统要求：不支持 macOS 10 及以下操作系统，请升级 macOS 到 11 或更高版本。*
 
 === "⚡ 国内极速下载 (推荐)"
@@ -102,7 +102,7 @@ Clash Verge 针对苹果不同的处理器芯片提供了不同的安装包，�
 
 ---
 
-## 🚀 5. 进阶： TUN 模式 (全流量接管)
+## 🚀 5. 进阶：TUN 模式 (全流量接管)
 
 若需要让 Mac 上的终端命令 (Terminal)、桌面端软件或部分游戏也走代理，请开启强大的 TUN 模式。
 
@@ -118,9 +118,41 @@ Clash Verge 针对苹果不同的处理器芯片提供了不同的安装包，�
 
 ---
 
-## 📺 6. 完整视频教程
+## 🔄 6. 订阅更新与客户端维护
 
-如果您在配置过程中遇到任何困难，可以观看下方为您准备的完整版视频教程：
+翻儿Cloud 会定期维护与扩容服务器节点。若发现节点大面积超时或无法连接，请及时更新订阅或升级客户端：
+
+=== "📡 手动与自动更新订阅"
+
+    1. 打开 Mac 上的 Clash Verge 客户端，进入左侧的 **「订阅 (Profiles)」** 页面。
+    2. 找到您导入的 `翻儿Cloud` 配置文件卡片。
+    3. 点击卡片右上角的 **「半圆形刷新箭头」** 图标（或右键选择「更新」/「更新（通过代理）」）。
+    4. 等待上方进度条跑完，节点列表即会自动同步至最新状态。
+
+    <div align="center">
+      <img src="https://ifanr.org/file/e6e8865181edb849cceae.png" alt="macOS Clash Verge 更新订阅" width="80%">
+    </div>
+
+    > 💡 **自动化维护与排障：** 强烈建议在编辑订阅时将 **“更新间隔”** 设为 `1440` 分钟（每天自动刷新）；若遇更新失败，请检查 Mac 本地时间是否与 [time.is](https://time.is) 同步，并先开启「系统代理」或 TUN 模式（或切换“全局”模式）后通过代理更新。
+
+=== "⬆️ 在线升级客户端版本"
+
+    保持客户端处于最新版本，能够获得更好的协议支持与更低的内核占用。Clash Verge 支持应用内平滑升级：
+
+    1. 注意观察桌面右上角或程序坞中客户端图标，若出现红色的 **“NEW”** 字样，表示有新版本可供升级。
+    2. 点击带有“NEW”提示的图标，系统会弹出升级提示页面。
+    3. 直接在此页面点击 **「更新 (Update)」**。
+    4. 下载完成后，软件会自动重启并应用最新版本。
+
+    <div align="center">
+      <img src="https://ifanr.org/file/ff8cffd5be74532206f9a.png" alt="macOS Clash Verge 在线升级" width="80%">
+    </div>
+
+---
+
+## 📺 7. 完整视频教程
+
+如果您在配置或维护过程中遇到任何困难，可以观看下方为您准备的完整版视频教程：
 
 !!! note "YouTube 完整版配置指南"
     <div align="center">
@@ -129,12 +161,12 @@ Clash Verge 针对苹果不同的处理器芯片提供了不同的安装包，�
       </a>
       <br>
       <br>
-      👉 <strong><a href="https://www.youtube.com/watch?v=tNq4WQ3jvog" target="_blank">点击观看：macOS Clash Verge 详细配置视频教程</a></strong>
+      👉 <strong><a href="https://www.youtube.com/watch?v=tNq4WQ3jvog" target="_blank">点击观看：macOS Clash Verge 详细配置与维护视频教程</a></strong>
     </div>
 
 ---
 
-## 🛡️ 7. 账号安全须知
+## 🛡️ 8. 账号安全须知
 
 !!! danger "关键隐私提示"
     您的**订阅链接**属于您的个人加密凭证！请务必妥善保管，**切勿在任何公开平台（如贴吧、群聊、论坛）截图或泄露**，以免造成流量超标或账号失效。

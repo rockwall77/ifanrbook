@@ -1,7 +1,7 @@
 ---
-title: Clash Verge-Rev for Windows 详细使用教程与配置指南
-description: 2026年最新翻儿Cloud Clash Verge-Rev 客户端下载、安装、一键订阅配置、代理设置及 TUN 模式开启的保姆级图文视频教程。
-keywords: [Clash Verge, Clash Verge-Rev, Windows科学上网, 翻儿Cloud, TUN模式, 代理设置, 一键导入]
+title: Clash Verge-Rev for Windows 详细使用与更新订阅教程 (2026版)
+description: 2026年最新翻儿Cloud Clash Verge-Rev 客户端下载、安装、一键订阅配置、代理设置、TUN 模式开启、订阅更新及故障排查保姆级图文视频教程。
+keywords: [Clash Verge, Clash Verge-Rev, Windows科学上网, 翻儿Cloud, TUN模式, 代理设置, 一键导入, Clash Verge更新, Clash订阅更新]
 ---
 
 # 💻 Clash Verge-Rev For Windows 使用指南 (2026 版)
@@ -84,7 +84,7 @@ keywords: [Clash Verge, Clash Verge-Rev, Windows科学上网, 翻儿Cloud, TUN�
 
 ---
 
-## 🚀 5. 进阶： TUN 模式 (全流量接管)
+## 🚀 5. 进阶：TUN 模式 (全流量接管)
 
 若您需要实现终端命令、桌面端大型游戏等全系统流量代理，请开启更为强大的 TUN 模式。
 
@@ -102,9 +102,34 @@ keywords: [Clash Verge, Clash Verge-Rev, Windows科学上网, 翻儿Cloud, TUN�
 
 ---
 
-## 📺 6. 完整视频教程
+## 🔄 6. 订阅更新与故障排查
 
-如果您在配置过程中遇到任何困难，可以观看下方为您准备的完整版视频教程：
+翻儿Cloud 会定期维护与扩容节点。若发现节点无法连接或显示超时，请及时更新您的专属订阅：
+
+=== "📡 更新订阅配置"
+
+    1. 打开 Clash Verge 客户端，进入左侧的 **「订阅」** 页面。
+    2. 选中您的专属配置文件，**点击鼠标右键**。
+    3. 选择 **「更新」** 或 **「更新 (通过代理)」**，等待进度条完成，节点列表将自动刷新。
+
+    ??? tip "▶️ 点击展开：更新订阅配置演示视频"
+        <video width="100%" controls referrerpolicy="no-referrer" preload="metadata">
+          <source src="https://itsmyimg.sev7.xyz/i26pic/clash-fresh-sub.mp4" type="video/mp4">
+        </video>
+        *(💡 若视频依然缓冲较慢，可 <a href="https://itsmyimg.sev7.xyz/i26pic/clash-fresh-sub.mp4" target="_blank">点击此处直接播放</a>)*
+
+=== "🛠️ 更新失败排障建议"
+
+    若更新订阅失败或一直超时，请按以下顺序排查：
+
+    1. **检查时间与代理状态：** 核实电脑时间是否与 [time.is](https://time.is) 同步；确保已开启「系统代理」或 TUN 模式（并选中一个仍可用的旧节点）后再选择「更新 (通过代理)」重试。
+    2. **重置订阅：** 若问题依旧，请在「订阅」页面右键删除旧的 `.yaml` 配置文件，并回到官网重新复制最新订阅链接导入。
+
+---
+
+## 📺 7. 完整视频教程
+
+如果您在配置或维护过程中遇到任何困难，可以观看下方为您准备的完整版视频教程：
 
 !!! note "YouTube 完整版配置指南"
     <div align="center" style="display: flex; justify-content: space-between; gap: 4%;">
@@ -126,7 +151,7 @@ keywords: [Clash Verge, Clash Verge-Rev, Windows科学上网, 翻儿Cloud, TUN�
 
 ---
 
-## 🛡️ 7. 账号安全须知
+## 🛡️ 8. 账号安全须知
 
 !!! danger "关键隐私提示"
     您的**订阅链接**属于您的个人加密凭证！请务必妥善保管，**切勿在任何公开平台（如贴吧、群聊、论坛）截图或泄露**，以免造成流量超标或账号失效。
