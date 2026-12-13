@@ -6,6 +6,7 @@ site_author: 翻儿Cloud
 theme:
   name: material
   language: zh  # 设置默认语言为中文
+  favicon: assets/favicon.svg
   features:
     - navigation.expand
     - navigation.top
@@ -82,7 +83,7 @@ markdown_extensions:
   - md_in_html # 允许在 HTML 标签内写 Markdown
 
 nav:
-  - 📖 翻儿Cloud 官方地址: index.md
+  - 翻儿Cloud 官方地址: index.md
   - 📲 苹果手机:
       - Shadowrocket 使用教程: iPhone/shadowrocket.md
       - Stash 使用教程: iPhone/Stash.md
