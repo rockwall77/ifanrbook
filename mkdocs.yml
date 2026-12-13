@@ -84,10 +84,11 @@ markdown_extensions:
 nav:
   - 📖 翻儿Cloud 官方地址: index.md
   - 📲 苹果手机:
-      - shadowrocket使用教程: iPhone/shadowrocket.md 
-      - shadowrocket更新订阅教程: iPhone/iosgxdy.md
+      - Shadowrocket 使用教程: iPhone/shadowrocket.md
       - Stash 使用教程: iPhone/Stash.md
-      - Stash 更新订阅教程: iPhone/Stash-update.md
+      - Loon 使用教程: iPhone/Loon.md
+      - Quantumult X 使用教程: iPhone/QuantumultX.md
+      - Clash Mi 使用教程: iPhone/ClashMi.md
   - 📱 安卓手机:
       - Clash MetaForAndroid使用教程: Android/Clash-meta.md
       - Clash.Meta更新订阅教程: Android/Clashgengxindy.md
