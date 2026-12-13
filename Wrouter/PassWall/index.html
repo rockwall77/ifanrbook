@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="翻儿Cloud 官方使用文档与快速访问指南">
+        <meta name="description" content="2026年最新翻儿Cloud针对 OpenWrt / ImmortalWrt / iStoreOS 软路由 PassWall 插件的保姆级配置教程，全面支持 VLESS Reality Vision 协议、Xray 内核更新、订阅导入与大陆白名单分流设置。">
       
       
         <meta name="author" content="翻儿Cloud">
@@ -27,7 +27,7 @@
     
     
       
-        <title>PassWall 插件 - 翻儿Cloud 官方使用文档</title>
+        <title>OpenWrt 软路由 PassWall 插件详细配置教程 (2026版) - 翻儿Cloud 官方使用文档</title>
       
     
     
@@ -87,6 +87,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#openwrt-passwall-2026" class="md-skip">
+          跳转至
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -117,7 +122,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              PassWall 插件
+              OpenWrt 软路由 PassWall 插件详细配置教程 (2026版)
             
           </span>
         </div>
@@ -746,62 +751,6 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../Android/Surfboard/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Surfboard 使用教程
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../Android/Surfboard-updata/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Surfboard 更新订阅教程
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
@@ -904,62 +853,6 @@
     
   
     V2rayN MacOS更新订阅教程
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../MacBook/clashXPro/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    clashX Pro使用教程
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../MacBook/clashXPro-update/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    clashX Pro更新订阅教程
   
 
     
@@ -1418,6 +1311,26 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PassWall 插件
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
       
       <a href="./" class="md-nav__link md-nav__link--active">
         
@@ -1435,6 +1348,186 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📌 1. 插件简介与环境要求
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-xray" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ⚙️ 2. 检查并更新 Xray 内核组件（必做）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-cloud" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔗 3. 获取并导入翻儿Cloud 订阅
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔗 3. 获取并导入翻儿Cloud 订阅">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#cloud-v2ray" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第一步：复制翻儿Cloud V2Ray 订阅链接
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#passwall" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第二步：在 PassWall 中添加并拉取订阅
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 4. 核心参数配置与开启全屋代理
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🚀 4. 核心参数配置与开启全屋代理">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第一步：基础代理设置
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dns" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第二步：分流模式与 DNS 配置（关键）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第三步：保存应用并验证连通性
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔄 5. 规则更新与常见故障排查
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔄 5. 规则更新与常见故障排查">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        定期更新分流规则（强烈建议）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        常见故障排查
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🛡️ 6. 账号安全须知
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -1465,6 +1558,177 @@
   
   
   
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📌 1. 插件简介与环境要求
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-xray" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ⚙️ 2. 检查并更新 Xray 内核组件（必做）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-cloud" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔗 3. 获取并导入翻儿Cloud 订阅
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔗 3. 获取并导入翻儿Cloud 订阅">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#cloud-v2ray" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第一步：复制翻儿Cloud V2Ray 订阅链接
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#passwall" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第二步：在 PassWall 中添加并拉取订阅
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 4. 核心参数配置与开启全屋代理
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🚀 4. 核心参数配置与开启全屋代理">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第一步：基础代理设置
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dns" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第二步：分流模式与 DNS 配置（关键）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第三步：保存应用并验证连通性
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔄 5. 规则更新与常见故障排查
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔄 5. 规则更新与常见故障排查">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        定期更新分流规则（强烈建议）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        常见故障排查
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🛡️ 6. 账号安全须知
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -1481,15 +1745,210 @@
 
 
 
-  <h1>PassWall 插件</h1>
+<h1 id="openwrt-passwall-2026">🌐 OpenWrt 软路由 PassWall 插件配置指南 (2026 版)<a class="headerlink" href="#openwrt-passwall-2026" title="Permanent link">&para;</a></h1>
+<div class="admonition warning">
+<p class="admonition-title">开始前必读（防错检查）</p>
+<p>为了确保软路由代理服务能够稳定接管全屋设备（电脑、手机、电视盒子、游戏主机等），在开始配置前，请务必确认以下环境：</p>
+<ul>
+<li>✅ <strong>系统时间同步：</strong> 翻儿Cloud 当前采用 <strong>VLESS Reality Vision</strong> 协议，对时间精度要求极高。请进入 OpenWrt 后台 <strong>「系统」→「系统」</strong>，确认已启用 NTP 同步并点击「同步浏览器时间」，或访问 <a href="https://time.is">time.is</a> 检查时间误差在 30 秒以内。</li>
+<li>✅ <strong>核心组件要求（关键）：</strong> PassWall <strong>必须安装并更新至新版 Xray-core（或 Sing-box）内核</strong>！旧版 <code>v2ray-core</code> 或过旧的 Xray 版本<strong>不支持</strong> VLESS Reality Vision 协议，会导致节点无法连接。</li>
+<li>✅ <strong>关闭冲突插件：</strong> 严禁与 <strong>OpenClash / PassWall2 / SSR Plus+ / HomeProxy / Nikki</strong> 同时运行，请先彻底关闭其他代理插件。</li>
+<li>✅ <strong>有效订阅：</strong> 确保您的 <strong>翻儿Cloud</strong> 会员套餐未过期且流量充足。</li>
+</ul>
+</div>
+<hr />
+<h2 id="1">📌 1. 插件简介与环境要求<a class="headerlink" href="#1" title="Permanent link">&para;</a></h2>
+<div class="admonition info">
+<p class="admonition-title">PassWall 插件简介</p>
+<p><strong>PassWall</strong> 是 OpenWrt / ImmortalWrt / iStoreOS 软路由平台上轻量、稳定且极易上手的代理插件，底层原生调用 <strong>Xray-core / Sing-box</strong> 内核，资源占用低、运行极其稳定，对 <strong>VLESS + Reality + XTLS-Vision</strong> 协议具有天然的最佳兼容性，非常适合中小内存软路由及追求极简稳定的家庭网络环境。</p>
+<ul>
+<li>👉 <strong>官方项目仓库：</strong> <a href="https://github.com/xiaorouji/openwrt-passwall">xiaorouji/openwrt-passwall (GitHub)</a></li>
+<li>👉 <strong>适用系统：</strong> OpenWrt、ImmortalWrt、iStoreOS、Lean LEDE 等主流软路由固件。</li>
+</ul>
+</div>
+<div class="admonition note">
+<p class="admonition-title">版本说明</p>
+<p>本教程以主流 <strong>PassWall（一代）</strong> 界面为例编写；若您使用的是 <strong>PassWall2</strong>，核心步骤（更新 Xray 内核 → 节点订阅导入 V2Ray 链接 → 选择节点并启用总开关）基本一致，仅在分流界面中 PassWall2 采用规则分流节点方式配置。</p>
+</div>
+<hr />
+<h2 id="2-xray">⚙️ 2. 检查并更新 Xray 内核组件（必做）<a class="headerlink" href="#2-xray" title="Permanent link">&para;</a></h2>
+<p>为确保完整支持翻儿Cloud 的 <strong>VLESS Reality Vision</strong> 协议，导入订阅前请先核实 Xray 内核版本：</p>
+<ol>
+<li>登录 OpenWrt 软路由管理后台，左侧菜单进入 <strong>「服务」→「PassWall」</strong>。</li>
+<li>点击顶部选项卡 <strong>「组件更新」</strong>。</li>
+<li>查看 <strong>「Xray」</strong> 一行的当前版本：</li>
+<li>确认已安装且版本较新（建议 <code>v1.8.x</code> / <code>v24.x</code> / <code>v25.x</code> 及以上最新版）；</li>
+<li>若显示未安装或版本过旧，点击右侧的 <strong>「更新」</strong> 按钮将其升级至最新版本。</li>
+<li>点击底部的 <strong>「保存并应用」</strong>。</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">组件更新超时怎么办？</p>
+<p>如在未翻墙环境下直接点击更新提示连接 GitHub 失败，可先检查固件是否自带较新版本的 Xray（大多数 2024～2026 年编译的新版 OpenWrt / iStoreOS 固件已内置支持 Reality 的 Xray 内核），先按下方步骤导入订阅连上外网后，再回到「组件更新」通过代理升级至最新版即可。</p>
+</div>
+<hr />
+<h2 id="3-cloud">🔗 3. 获取并导入翻儿Cloud 订阅<a class="headerlink" href="#3-cloud" title="Permanent link">&para;</a></h2>
+<h3 id="cloud-v2ray">第一步：复制翻儿Cloud V2Ray 订阅链接<a class="headerlink" href="#cloud-v2ray" title="Permanent link">&para;</a></h3>
+<ol>
+<li>浏览器访问并登录 <strong><a href="https://zifanr.net/">翻儿Cloud 官方控制台</a></strong>。
+   <em>(💡 </em><em>防失联提示：</em><em> 若大陆网络波动导致官网无法直接打开，请牢记并前往我们的永久发布页 </em><em><a href="https://get.imfaner.com/">https://get.imfaner.com/</a></em><em> 获取最新可用入口。)</em></li>
+<li>在官网「首页」右下角的便捷导入区，点击 <strong>「复制 V2ray 订阅链接」</strong>（⚠️ 注意：PassWall 使用的是 <strong>V2Ray 通用订阅</strong>，不是 Clash 订阅）。</li>
+</ol>
+<div align="center">
+  <img src="../../assets/external/itsmyimg.sev7.xyz/i26pic/v2-sub.png" alt="复制翻儿Cloud V2Ray订阅链接" width="90%">
+</div>
 
-<p><strong>咕噜咕噜ing</strong></p>
+<h3 id="passwall">第二步：在 PassWall 中添加并拉取订阅<a class="headerlink" href="#passwall" title="Permanent link">&para;</a></h3>
+<ol>
+<li>回到 OpenWrt 后台，进入 <strong>「服务」→「PassWall」→「节点订阅」</strong>。</li>
+<li>点击页面下方的 <strong>「添加」</strong> 按钮，新增一条订阅配置：</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">配置项</th>
+<th style="text-align: left;">推荐填写 / 设置</th>
+<th style="text-align: left;">说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>开启</strong></td>
+<td style="text-align: left;">✅ 勾选</td>
+<td style="text-align: left;">启用当前订阅分组</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>备注名称</strong></td>
+<td style="text-align: left;"><code>ifanrCloud</code></td>
+<td style="text-align: left;">方便在节点列表中识别翻儿Cloud 线路</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>订阅 URL</strong></td>
+<td style="text-align: left;">粘贴翻儿Cloud V2Ray 订阅链接</td>
+<td style="text-align: left;">刚刚从官网复制的 V2Ray 订阅地址</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>开启自动更新订阅</strong></td>
+<td style="text-align: left;">✅ 勾选</td>
+<td style="text-align: left;">建议开启，自动同步最新服务器节点</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>自动更新时间</strong></td>
+<td style="text-align: left;">每天凌晨（如 <code>04:00</code>）</td>
+<td style="text-align: left;">避开日常高峰期自动刷新节点</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>User-Agent</strong></td>
+<td style="text-align: left;">保持默认（或填 <code>v2rayN</code>）</td>
+<td style="text-align: left;">一般留空或默认即可</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>过滤模式</strong></td>
+<td style="text-align: left;">保持默认（不过滤）</td>
+<td style="text-align: left;">避免误过滤掉 VLESS Reality 节点</td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>点击页面底部的 <strong>「保存并应用」</strong>。</li>
+<li>回到 <strong>「节点订阅」</strong> 页面，点击该订阅行右侧的 <strong>「手动订阅」</strong>（或底部的「手动订阅所有」）按钮。</li>
+<li>等待几秒后切换到 <strong>「节点列表」</strong> 选项卡，若成功刷出翻儿Cloud 的各国家/地区线路（且协议显示为 <code>Xray / VLESS</code>），即表示订阅导入成功！</li>
+</ol>
+<hr />
+<h2 id="4">🚀 4. 核心参数配置与开启全屋代理<a class="headerlink" href="#4" title="Permanent link">&para;</a></h2>
+<h3 id="_1">第一步：基础代理设置<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h3>
+<p>切换到 <strong>「基本设置」</strong> 选项卡，按以下推荐方案配置核心参数：</p>
+<ol>
+<li><strong>主开关：</strong> ✅ 勾选启用。</li>
+<li><strong>TCP 节点：</strong> 在下拉菜单中选择一条翻儿Cloud 的具体国家/地区线路节点（如香港、日本、新加坡、美国等）。</li>
+<li><em>(⚠️ </em><em>注意：</em><em> 请勿选择带有“官方导航、剩余流量、过期时间”等字样的信息提示节点！)</em></li>
+<li><strong>UDP 节点：</strong> 强烈建议选择 <strong>「与 TCP 节点相同」</strong>（保证语音通话、联机游戏、HTTP/3 QUIC 及 DNS 转发稳定畅通）。</li>
+<li><strong>SOCKS 代理：</strong> 无特殊需求保持默认即可。</li>
+</ol>
+<h3 id="dns">第二步：分流模式与 DNS 配置（关键）<a class="headerlink" href="#dns" title="Permanent link">&para;</a></h3>
+<p>在 <strong>「基本设置」</strong> 的下方（或 <strong>「DNS」/「模式」</strong> 子页签）中，推荐如下设置以兼顾国内速度与海外访问：</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">🌟 大陆白名单模式（强烈推荐）</label><label for="__tabbed_1_2">⚡ GFW 列表模式（最省流量）</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<ul>
+<li><strong>TCP 代理模式：</strong> 选择 <strong><code>中国列表以外</code></strong>（又称大陆白名单模式）。</li>
+<li><strong>UDP 代理模式：</strong> 选择 <strong><code>中国列表以外</code></strong>。</li>
+<li><strong>优点：</strong> 所有中国大陆网站与 IP 全部直连，不消耗翻儿Cloud 流量且保持本地满速；所有海外网站（包括冷门外网、AI 工具、学术站点）自动走代理，省心无死角。</li>
+</ul>
+</div>
+<div class="tabbed-block">
+<ul>
+<li><strong>TCP 代理模式：</strong> 选择 <strong><code>GFW列表</code></strong>。</li>
+<li><strong>UDP 代理模式：</strong> 选择 <strong><code>GFW列表</code></strong>。</li>
+<li><strong>优点：</strong> 仅命中被墙域名名单的网站才走代理，其他海外直连站点也走本地网络，适合仅需访问常见外网且希望最大程度节省流量的场景。</li>
+</ul>
+</div>
+</div>
+</div>
+<p><strong>DNS 推荐配置（防 DNS 污染）：</strong></p>
+<ul>
+<li><strong>过滤代理域名 IPv6：</strong> ✅ 建议勾选（防止 IPv6 泄漏导致分流失效或流媒体地区识别错误）。</li>
+<li><strong>远程 DNS：</strong> 推荐使用 <code>1.1.1.1</code>（Cloudflare）或 <code>8.8.8.8</code>（Google），查询方式选择 <strong>通过代理（Xray / TCP / DoH）</strong>。</li>
+<li><strong>直连 DNS：</strong> 保持默认（使用运营商 DNS 或 <code>223.5.5.5</code> / <code>119.29.29.29</code>），确保国内网站解析就近 CDN。</li>
+</ul>
+<h3 id="_2">第三步：保存应用并验证连通性<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h3>
+<ol>
+<li>点击页面最底部的 <strong>「保存并应用」</strong>。</li>
+<li>等待 5～10 秒刷新页面，查看顶部运行状态栏：</li>
+<li><strong>TCP 节点 / UDP 节点</strong> 均显示绿色的 <strong>「运行中」</strong>；</li>
+<li>点击下方的连通性测试按钮，<strong>「百度连接」</strong> 与 <strong>「谷歌连接 / GitHub 连接」</strong> 均显示正常延迟数值（如 <code>25ms</code> / <code>120ms</code>），即代表全屋科学上网已成功开启！</li>
+</ol>
+<hr />
+<h2 id="5">🔄 5. 规则更新与常见故障排查<a class="headerlink" href="#5" title="Permanent link">&para;</a></h2>
+<h3 id="_3">定期更新分流规则（强烈建议）<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h3>
+<ol>
+<li>进入 PassWall 的 <strong>「规则管理」</strong> 选项卡。</li>
+<li>勾选启用 <strong>「自动更新规则」</strong>（建议每周更新一次），确保 <code>gfwlist</code>、<code>chnroute</code>（大陆 IP 段）、<code>geosite</code> 与 <code>geoip</code> 保持最新。</li>
+<li>首次配置完成后，建议手动点击一次 <strong>「手动更新」</strong>，等待规则库下载完成。</li>
+</ol>
+<h3 id="_4">常见故障排查<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h3>
+<div class="tabbed-set tabbed-alternate" data-tabs="2:3"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio" /><input id="__tabbed_2_2" name="__tabbed_2" type="radio" /><input id="__tabbed_2_3" name="__tabbed_2" type="radio" /><div class="tabbed-labels"><label for="__tabbed_2_1">📡 更新订阅失败 / 提示超时</label><label for="__tabbed_2_2">🛠️ 节点全红 / 谷歌打不开</label><label for="__tabbed_2_3">🐢 国内网站变慢 / 分流异常</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<p>由于大陆网络环境干扰，有时直接拉取订阅可能超时：
+1. 确保当前 PassWall 处于开启状态，且已选中一条<strong>还能正常连通的旧节点</strong>。
+2. 进入 <strong>「节点订阅」</strong> 页面，勾选 <strong>「通过代理更新订阅」</strong>，保存后再点击 <strong>「手动订阅」</strong>。
+3. 如仍失败，请访问翻儿Cloud 永久发布页 <strong><a href="https://get.imfaner.com/">https://get.imfaner.com/</a></strong> 核实最新官网地址并检查会员套餐是否过期。</p>
+</div>
+<div class="tabbed-block">
+<p>请依次排查以下 4 项高频原因：
+1. <strong>确认 Xray 内核版本：</strong> 进入「组件更新」确认 <code>Xray</code> 内核已安装且为较新版本（旧内核不支持 <strong>VLESS Reality Vision</strong>）。
+2. <strong>校准软路由时间：</strong> 进入 OpenWrt <strong>「系统」→「系统」</strong> 同步当前时间，确保与北京时间无偏差。
+3. <strong>排查节点选择与冲突插件：</strong> 确认没有误选“流量说明”节点，且已彻底停用 OpenClash / SSR Plus+ / HomeProxy 等其他代理插件。
+4. <strong>排查浏览器 DoH：</strong> 若仅电脑浏览器打不开外网，请在浏览器设置中关闭「安全 DNS（DNS over HTTPS）」或重启浏览器。</p>
+</div>
+<div class="tabbed-block">
+<ol>
+<li>进入 <strong>「规则管理」</strong> 手动更新 <code>chnroute</code>（中国 IP 列表）与 <code>geosite/geoip</code> 数据。</li>
+<li>检查 <strong>「基本设置」</strong> 中的代理模式是否误选成了「全局代理」，请改回 <strong><code>中国列表以外</code></strong> 或 <strong><code>GFW列表</code></strong>。</li>
+<li>若局域网存在 IPv6 导致的分流异常，可在 PassWall 中开启「过滤代理域名 IPv6」，或在 OpenWrt「网络 → 接口 → LAN」中按需调整 IPv6 分配策略。</li>
+</ol>
+</div>
+</div>
+</div>
+<hr />
+<h2 id="6">🛡️ 6. 账号安全须知<a class="headerlink" href="#6" title="Permanent link">&para;</a></h2>
+<div class="admonition danger">
+<p class="admonition-title">严禁泄露订阅地址</p>
+<p>您的订阅地址是您个人账号与流量凭证的总集成！为了保护您的财产安全：</p>
+<ul>
+<li><strong>绝对不要</strong>将订阅链接、节点分享链接或包含订阅 URL 的界面截图发送到任何微信群、QQ 群、贴吧或论坛。</li>
+<li>一旦被他人盗用，您的 <strong>翻儿Cloud 流量将被迅速耗尽</strong>，且可能触发防滥用机制导致账号封停。</li>
+</ul>
+</div>
 
 
 
 
 
 
+
+  
+  
 
 
 

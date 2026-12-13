@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="翻儿Cloud 官方使用文档与快速访问指南">
+        <meta name="description" content="2026年最新翻儿Cloud针对 OpenWrt / ImmortalWrt / iStoreOS 软路由 OpenClash 插件的保姆级配置教程，全面支持 VLESS Reality Vision 协议、Meta (Mihomo) 内核启用、Fake-IP 分流及定时订阅更新。">
       
       
         <meta name="author" content="翻儿Cloud">
@@ -29,7 +29,7 @@
     
     
       
-        <title>OpenClash 插件 - 翻儿Cloud 官方使用文档</title>
+        <title>OpenWrt 软路由 OpenClash 插件详细配置教程 (2026版) - 翻儿Cloud 官方使用文档</title>
       
     
     
@@ -89,6 +89,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#openwrt-openclash-2026" class="md-skip">
+          跳转至
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -119,7 +124,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              OpenClash 插件
+              OpenWrt 软路由 OpenClash 插件详细配置教程 (2026版)
             
           </span>
         </div>
@@ -748,62 +753,6 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../Android/Surfboard/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Surfboard 使用教程
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../Android/Surfboard-updata/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Surfboard 更新订阅教程
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
@@ -906,62 +855,6 @@
     
   
     V2rayN MacOS更新订阅教程
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../MacBook/clashXPro/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    clashX Pro使用教程
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../MacBook/clashXPro-update/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    clashX Pro更新订阅教程
   
 
     
@@ -1392,6 +1285,26 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OpenClash 插件
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
       
       <a href="./" class="md-nav__link md-nav__link--active">
         
@@ -1409,6 +1322,169 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📌 1. 插件简介与环境要求
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-meta-mihomo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ⚙️ 2. 检查并启用 Meta (Mihomo) 内核（必做）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-cloud" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔗 3. 获取并导入翻儿Cloud 订阅
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔗 3. 获取并导入翻儿Cloud 订阅">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#cloud-clash" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第一步：复制翻儿Cloud Clash 订阅链接
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#openclash" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第二步：在 OpenClash 中添加订阅
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-openclash" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 4. 核心模式设置与启动 OpenClash
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🚀 4. 核心模式设置与启动 OpenClash">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第一步：选择运行模式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第二步：推荐开启的进阶优化（可选但推荐）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第三步：启动插件并验证状态
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎛️ 5. 使用控制面板切换节点与测速
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔄 6. 订阅更新与常见故障排查
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🛡️ 7. 账号安全须知
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -1467,6 +1543,160 @@
   
   
   
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📌 1. 插件简介与环境要求
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-meta-mihomo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ⚙️ 2. 检查并启用 Meta (Mihomo) 内核（必做）
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-cloud" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔗 3. 获取并导入翻儿Cloud 订阅
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔗 3. 获取并导入翻儿Cloud 订阅">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#cloud-clash" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第一步：复制翻儿Cloud Clash 订阅链接
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#openclash" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第二步：在 OpenClash 中添加订阅
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-openclash" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 4. 核心模式设置与启动 OpenClash
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🚀 4. 核心模式设置与启动 OpenClash">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第一步：选择运行模式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第二步：推荐开启的进阶优化（可选但推荐）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        第三步：启动插件并验证状态
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎛️ 5. 使用控制面板切换节点与测速
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔄 6. 订阅更新与常见故障排查
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🛡️ 7. 账号安全须知
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -1483,15 +1713,213 @@
 
 
 
-  <h1>OpenClash 插件</h1>
+<h1 id="openwrt-openclash-2026">🐱 OpenWrt 软路由 OpenClash 插件配置指南 (2026 版)<a class="headerlink" href="#openwrt-openclash-2026" title="Permanent link">&para;</a></h1>
+<div class="admonition warning">
+<p class="admonition-title">开始前必读（防错检查）</p>
+<p>为了确保软路由代理服务能够稳定接管全屋设备（电脑、手机、Apple TV、游戏主机等），在开始配置前，请务必确认以下环境：</p>
+<ul>
+<li>✅ <strong>系统时间同步：</strong> 翻儿Cloud 当前采用 <strong>VLESS Reality Vision</strong> 协议，对时间精度要求极高。请进入 OpenWrt 后台 <strong>「系统」→「系统」</strong>，确认已启用 NTP 客户端并点击「同步浏览器时间」，或访问 <a href="https://time.is">time.is</a> 检查误差在 30 秒以内。</li>
+<li>✅ <strong>内核要求（关键）：</strong> 必须在 OpenClash 中安装并启用 <strong>Meta（Mihomo）内核</strong>！旧版原版 Clash / Clash Premium 内核<strong>不支持</strong> VLESS Reality Vision 协议，会导致节点全部超时。</li>
+<li>✅ <strong>关闭冲突插件：</strong> 严禁与 <strong>PassWall / PassWall2 / SSR Plus+ / HomeProxy / Nikki</strong> 等其他代理插件同时运行，请先将其彻底停用。</li>
+<li>✅ <strong>有效订阅：</strong> 确保您的 <strong>翻儿Cloud</strong> 会员套餐未过期且流量充足。</li>
+</ul>
+</div>
+<hr />
+<h2 id="1">📌 1. 插件简介与环境要求<a class="headerlink" href="#1" title="Permanent link">&para;</a></h2>
+<div class="admonition info">
+<p class="admonition-title">OpenClash 插件简介</p>
+<p><strong>OpenClash</strong> 是 OpenWrt / ImmortalWrt / iStoreOS 软路由平台上最受欢迎的透明代理插件，基于强大的 <strong>Mihomo（原 Clash.Meta）</strong> 内核，支持精细化规则分流、Fake-IP 极速解析、域名嗅探（Sniffer）以及可视化 Web 控制面板，非常适合全屋科学上网与流媒体解锁（Netflix、YouTube、Disney+、ChatGPT 等）。</p>
+<ul>
+<li>👉 <strong>官方项目仓库：</strong> <a href="https://github.com/vernesong/OpenClash">vernesong/OpenClash (GitHub)</a></li>
+<li>👉 <strong>建议系统环境：</strong> OpenWrt 22.03 / 23.05 / 24.10、ImmortalWrt 或 iStoreOS，建议路由器可用内存 ≥ 256MB（512MB 以上体验最佳）。</li>
+</ul>
+</div>
+<div class="admonition note">
+<p class="admonition-title">版本与内核说明</p>
+<p>本教程适用于<strong>已安装 OpenClash 插件（建议 v0.46 及以上版本）</strong>的软路由用户。不同固件编译版本的界面文字可能略有差异，请以实际后台菜单为准。</p>
+</div>
+<hr />
+<h2 id="2-meta-mihomo">⚙️ 2. 检查并启用 Meta (Mihomo) 内核（必做）<a class="headerlink" href="#2-meta-mihomo" title="Permanent link">&para;</a></h2>
+<p>由于翻儿Cloud 全线升级为 <strong>VLESS Reality Vision</strong> 协议，使用 OpenClash 前<strong>必须确保已下载并启用 Meta（Mihomo）内核</strong>：</p>
+<ol>
+<li>登录 OpenWrt 软路由管理后台，左侧菜单进入 <strong>「服务」→「OpenClash」</strong>。</li>
+<li>切换到顶部的 <strong>「插件设置」→「版本更新」</strong> 选项卡。</li>
+<li>查看 <strong>「[Meta] 内核」</strong> 的当前版本号：</li>
+<li>若已显示版本号（如 <code>v1.18.x</code> / <code>v1.19.x</code> 或更高），说明已安装；</li>
+<li>若显示 <strong>“未安装”</strong> 或版本过旧，点击对应的 <strong>「下载内核」</strong> 或 <strong>「一键检查更新」</strong> 按钮完成下载。</li>
+<li>切换到 <strong>「插件设置」→「模式设置」</strong>，确保运行内核已选择 <strong>Meta 内核</strong>（新版 OpenClash 默认仅使用 Meta 内核）。</li>
+</ol>
+<div class="admonition tip">
+<p class="admonition-title">内核下载失败怎么办？</p>
+<p>如果国内网络直接下载 GitHub 内核超时，可以在 <strong>「插件设置」→「版本更新」</strong> 中开启「使用代理更新」（需已有可用网络）或配置 GitHub 镜像加速地址；也可以在电脑端从 <a href="https://github.com/MetaCubeX/mihomo/releases">MetaCubeX/mihomo Releases</a> 手动下载对应 CPU 架构（如 <code>amd64</code>、<code>arm64</code>）的内核文件，解压重命名为 <code>clash_meta</code> 后通过 SCP/SFTP 上传至 <code>/etc/openclash/core/</code> 目录并赋予 <code>755</code> 权限。</p>
+</div>
+<hr />
+<h2 id="3-cloud">🔗 3. 获取并导入翻儿Cloud 订阅<a class="headerlink" href="#3-cloud" title="Permanent link">&para;</a></h2>
+<h3 id="cloud-clash">第一步：复制翻儿Cloud Clash 订阅链接<a class="headerlink" href="#cloud-clash" title="Permanent link">&para;</a></h3>
+<ol>
+<li>浏览器访问并登录 <strong><a href="https://zifanr.net/">翻儿Cloud 官方控制台</a></strong>。
+   <em>(💡 </em><em>防失联提示：</em><em> 若遇到官网无法直接访问，请务必收藏并前往我们的永久发布页 </em><em><a href="https://get.imfaner.com/">https://get.imfaner.com/</a></em><em> 获取最新可用入口。)</em></li>
+<li>在官网「首页」右下角的便捷导入区域，点击 <strong>「手动复制 ClashX 订阅」</strong>（或「复制 Clash 订阅链接」）。</li>
+</ol>
+<div align="center">
+  <img src="../../assets/external/itsmyimg.sev7.xyz/i26pic/ifanr.png" alt="复制翻儿Cloud Clash订阅" width="90%">
+</div>
 
-<p><strong>咕噜咕噜ing</strong></p>
+<h3 id="openclash">第二步：在 OpenClash 中添加订阅<a class="headerlink" href="#openclash" title="Permanent link">&para;</a></h3>
+<ol>
+<li>回到 OpenWrt 后台的 <strong>「服务」→「OpenClash」</strong>。</li>
+<li>点击顶部的 <strong>「配置订阅」</strong> 选项卡。</li>
+<li>勾选 <strong>「启用配置文件订阅」</strong>（若界面有此总开关），然后点击页面下方的 <strong>「添加」</strong> 按钮。</li>
+<li>在弹出的订阅编辑界面中按如下配置填写：</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">配置项</th>
+<th style="text-align: left;">推荐填写 / 设置</th>
+<th style="text-align: left;">说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>配置文件名</strong></td>
+<td style="text-align: left;"><code>ifanrCloud</code></td>
+<td style="text-align: left;">建议使用纯英文或数字，避免中文特殊字符引发报错</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>订阅地址</strong></td>
+<td style="text-align: left;">粘贴翻儿Cloud Clash 订阅链接</td>
+<td style="text-align: left;">刚刚从翻儿Cloud 官网复制的链接</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>开启自动更新</strong></td>
+<td style="text-align: left;">✅ 勾选启用</td>
+<td style="text-align: left;">强烈建议开启，自动同步最新可用节点</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>更新周期 / 时间</strong></td>
+<td style="text-align: left;">每天（如凌晨 <code>04:00</code>）</td>
+<td style="text-align: left;">避开白天使用高峰，无感更新线路</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>在线订阅转换</strong></td>
+<td style="text-align: left;">❌ <strong>保持关闭</strong></td>
+<td style="text-align: left;">翻儿Cloud 原生提供标准 Clash/Mihomo 订阅，无需额外转换</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>关键词过滤</strong></td>
+<td style="text-align: left;">留空（默认）</td>
+<td style="text-align: left;">无特殊需求保持默认即可</td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>点击页面底部的 <strong>「保存配置」</strong>。</li>
+<li>返回「配置订阅」列表页，点击 <strong>「更新配置」</strong>，等待系统拉取并校验 YAML 配置文件。</li>
+</ol>
+<blockquote>
+<p>⏳ <strong>提示：</strong> 首次拉取订阅可能需要数秒钟，页面日志提示配置下载成功且在 <strong>「配置管理」</strong> 中看到 <code>ifanrCloud.yaml</code> 时，即表示订阅导入成功！</p>
+</blockquote>
+<hr />
+<h2 id="4-openclash">🚀 4. 核心模式设置与启动 OpenClash<a class="headerlink" href="#4-openclash" title="Permanent link">&para;</a></h2>
+<h3 id="_1">第一步：选择运行模式<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h3>
+<p>切换到 <strong>「插件设置」→「模式设置」</strong>，根据您的家庭网络场景选择合适的运行模式：</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">⚡ Fake-IP（增强）模式（强烈推荐）</label><label for="__tabbed_1_2">🛡️ Redir-Host（兼容）模式（备选）</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<ul>
+<li><strong>适用人群：</strong> 绝大多数家庭用户、有 Apple TV / Android TV / 游戏主机 / ChatGPT / 流媒体需求的用户。</li>
+<li><strong>优点：</strong> DNS 解析速度极快、防 DNS 污染能力最强、规则分流最精准，几乎零延迟。</li>
+<li><strong>设置方式：</strong></li>
+<li><strong>运行模式</strong> 选择 <code>Fake-IP（增强）模式</code>。</li>
+<li><strong>代理模式</strong> 选择 <code>Rule（规则模式）</code>（国内直连、海外走代理）。</li>
+<li>点击 <strong>「保存配置」</strong>。</li>
+</ul>
+</div>
+<div class="tabbed-block">
+<ul>
+<li><strong>适用人群：</strong> 局域网内有特殊内网穿透（如 DDNS、NAS 反向代理）、部分对 Fake-IP 敏感的国内网游或特定物联网设备。</li>
+<li><strong>优点：</strong> 局域网设备直接拿到真实 IP，兼容性极高。</li>
+<li><strong>设置方式：</strong></li>
+<li><strong>运行模式</strong> 选择 <code>Redir-Host（兼容）模式</code>。</li>
+<li><strong>代理模式</strong> 选择 <code>Rule（规则模式）</code>。</li>
+<li>建议在 <strong>「覆写设置」→「DNS 设置」</strong> 中确认已启用「本地 DNS 劫持」。</li>
+</ul>
+</div>
+</div>
+</div>
+<h3 id="_2">第二步：推荐开启的进阶优化（可选但推荐）<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h3>
+<p>在 <strong>「覆写设置」</strong> 中，可以检查以下常用优化项：</p>
+<ul>
+<li><strong>Meta 设置 → 启用域名嗅探（Sniffer）：</strong> ✅ 建议开启（有助于解决流媒体 App、Telegram、部分直连 IP 访问时的分流不准问题）。</li>
+<li><strong>DNS 设置 → 本地 DNS 劫持：</strong> 推荐选择 <code>使用 Dnsmasq 转发</code> 或 <code>使用防火墙转发</code>，防止局域网设备 DNS 泄漏。</li>
+<li><strong>GEO 数据库订阅：</strong> 在 <strong>「插件设置」→「GEO 数据库订阅」</strong> 中勾选 <code>自动更新 GeoIP / GeoSite 数据库</code>，保证国内/海外分流规则长期准确。</li>
+</ul>
+<h3 id="_3">第三步：启动插件并验证状态<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h3>
+<ol>
+<li>切换到 <strong>「运行状态」</strong> 选项卡。</li>
+<li>确认当前选中的配置文件为 <code>ifanrCloud.yaml</code>。</li>
+<li>点击 <strong>「启动 OpenClash」</strong>（或先点「应用配置」）。</li>
+<li>等待约 10～20 秒，当顶部状态栏显示 <strong>「运行中」</strong>（绿色状态指示）且内核版本正常显示时，即代表 OpenClash 启动成功！</li>
+</ol>
+<hr />
+<h2 id="5">🎛️ 5. 使用控制面板切换节点与测速<a class="headerlink" href="#5" title="Permanent link">&para;</a></h2>
+<p>OpenClash 启动后，所有节点切换、延迟测试与分流查看均在 Web 控制面板中完成：</p>
+<ol>
+<li>在 <strong>「运行状态」</strong> 页面，点击 <strong>「打开 YACD 控制面板」</strong> 或 <strong>「打开 MetaCubeXD / Zashboard 面板」</strong>。</li>
+<li>左侧菜单进入 <strong>「代理（Proxies）」</strong> 页面：</li>
+<li>顶部模式确认处于 <strong>「规则（Rule）」</strong>；</li>
+<li>点击策略组右上角的 <strong>闪电 / 测速图标</strong>，对翻儿Cloud 节点进行批量延迟测试；</li>
+<li>在各策略组（如主节点选择、流媒体、AI 服务等）中选中延迟低、状态正常的国家/地区节点即可（⚠️ 请勿选择“剩余流量 / 过期时间 / 官网地址”等信息提示节点）。</li>
+</ol>
+<hr />
+<h2 id="6">🔄 6. 订阅更新与常见故障排查<a class="headerlink" href="#6" title="Permanent link">&para;</a></h2>
+<p>中国大陆网络环境会动态变化，保持节点订阅与核心组件最新是稳定畅通的关键。</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="2:3"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio" /><input id="__tabbed_2_2" name="__tabbed_2" type="radio" /><input id="__tabbed_2_3" name="__tabbed_2" type="radio" /><div class="tabbed-labels"><label for="__tabbed_2_1">📡 常规手动更新订阅</label><label for="__tabbed_2_2">🛠️ 故障排查：节点全部超时 / 打不开外网</label><label for="__tabbed_2_3">🌐 故障排查：订阅拉取失败</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<ol>
+<li>进入 OpenWrt 后台 <strong>「服务」→「OpenClash」→「配置订阅」</strong>。</li>
+<li>找到 <code>ifanrCloud</code> 订阅项，点击 <strong>「更新配置」</strong>。</li>
+<li>系统拉取完新节点后会自动重载配置，稍等几秒即可生效。</li>
+</ol>
+</div>
+<div class="tabbed-block">
+<p>如果启动成功但外网完全不通，请按以下顺序逐项排查：</p>
+<ol>
+<li><strong>检查内核是否为 Meta（最常见）：</strong> 确认已安装并启用 <strong>Meta（Mihomo）内核</strong>，原版 Clash 内核不支持 <strong>VLESS Reality Vision</strong>。</li>
+<li><strong>检查软路由系统时间：</strong> 进入 OpenWrt <strong>「系统」→「系统」</strong>，确认当前时间与北京时间一致（时间偏差超过 1 分钟会导致 Reality 握手直接失败）。</li>
+<li><strong>检查插件冲突：</strong> 确认已关闭 PassWall、SSR Plus+、HomeProxy 等同类插件，并检查软路由防火墙是否误开启了与 OpenClash 冲突的硬件加速（部分老旧固件开启 Flow Offloading 可能导致透明代理异常，可尝试关闭测试）。</li>
+<li><strong>检查客户端/浏览器 DoH 设置：</strong> 如果只有单个设备打不开，关闭 Chrome/Edge 浏览器中的「使用安全 DNS（DoH）」或清除设备 DNS 缓存后重试。</li>
+</ol>
+</div>
+<div class="tabbed-block">
+<ol>
+<li><strong>利用旧节点代理拉取：</strong> 在 OpenClash 仍处于运行状态且有任意一个旧节点可用时，进入 <strong>「配置订阅」</strong> 编辑该订阅，开启「通过代理更新」，再点击「更新配置」。</li>
+<li><strong>检查套餐状态：</strong> 登录 <strong><a href="https://zifanr.net/">翻儿Cloud 官网</a></strong>（或通过发布页 <strong><a href="https://get.imfaner.com/">https://get.imfaner.com/</a></strong> 获取最新域名），确认账号未过期且未超出流量上限。</li>
+</ol>
+</div>
+</div>
+</div>
+<hr />
+<h2 id="7">🛡️ 7. 账号安全须知<a class="headerlink" href="#7" title="Permanent link">&para;</a></h2>
+<div class="admonition danger">
+<p class="admonition-title">严禁泄露订阅地址</p>
+<p>您的订阅地址是您个人账号与流量凭证的总集成！为了保护您的财产安全：</p>
+<ul>
+<li><strong>绝对不要</strong>将订阅链接、配置文件或带有订阅 URL 的后台截图发送到任何微信群、QQ 群、贴吧或论坛。</li>
+<li>建议在软路由中设置好「自动更新订阅」后妥善保管链接，<strong>切勿随意分享给他人使用</strong>，以免流量被盗刷或触发防滥用机制导致账号封停。</li>
+</ul>
+</div>
 
 
 
 
 
 
+
+  
+  
 
 
 
