@@ -6,6 +6,7 @@ site_author: 翻儿Cloud
 theme:
   name: material
   language: zh  # 设置默认语言为中文
+  logo: assets/logo.svg
   favicon: assets/favicon.svg
   features:
     - navigation.expand
