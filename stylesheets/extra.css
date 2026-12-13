@@ -1,0 +1,15 @@
+/* 收紧顶栏 Logo 与站点标题之间的间距，让图标与文字更紧凑协调 */
+.md-header__button.md-logo {
+  margin-right: 0;
+  padding-right: 0.25rem;
+}
+
+.md-header__button.md-logo img,
+.md-header__button.md-logo svg {
+  height: 1.45rem;
+  width: auto;
+}
+
+.md-header__title {
+  margin-left: 0.2rem !important;
+}
